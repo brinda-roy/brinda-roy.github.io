@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Brinda Roy studies Applied Economics &amp; Management at Cornell Dyson and is exploring finance and consulting internships.">
+<title>Brinda Roy | Cornell Dyson</title>
+<style>
+:root { --paper:#faf7f2; --ink:#22252b; --wine:#7c2438; --muted:#59514f; --line:#dcd0c9; --soft:#f2e8e4; --offset:5.5rem; }
+* { box-sizing:border-box; }
+html { scroll-padding-top:var(--offset); }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.6 system-ui,sans-serif; }
+a { color:var(--wine); text-underline-offset:.22em; }
+a:focus-visible { outline:2px solid var(--wine); outline-offset:4px; }
+.wrap { width:min(68rem, calc(100% - 3rem)); margin-inline:auto; }
+header { position:sticky; top:0; z-index:2; border-bottom:1px solid var(--line); background:var(--paper); }
+nav { display:flex; justify-content:space-between; align-items:center; gap:1rem; min-height:4.1rem; }
+nav a { text-decoration:none; display:block; padding:.45rem 0; }
+nav a:hover { text-decoration:underline; }
+.brand { font:700 1.28rem Georgia,serif; white-space:nowrap; }
+nav ul { display:flex; gap:clamp(.65rem, 2.7vw, 2rem); list-style:none; margin:0; padding:0; font-size:.9rem; font-weight:650; }
+.skip { position:fixed; top:.6rem; left:1rem; z-index:3; transform:translateY(-200%); background:var(--paper); padding:.5rem; }
+.skip:focus { transform:none; }
+h1,h2,h3 { font-family:Georgia,serif; line-height:1.13; margin:0; }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(13rem,22rem); align-items:center; gap:clamp(2rem,7vw,7rem); padding:clamp(3rem,8vw,7rem) 0; }
+h1 { font-size:clamp(3.75rem,9vw,7.2rem); font-weight:400; letter-spacing:-.065em; }
+.title { font-size:clamp(1.13rem,2vw,1.47rem); line-height:1.38; font-weight:650; margin:.95rem 0 .6rem; }
+.interest { margin:0 0 1.5rem; color:var(--muted); max-width:34rem; }
+.actions { display:flex; align-items:center; flex-wrap:wrap; gap:.75rem 1.3rem; font-weight:650; }
+.button { background:var(--wine); color:white; text-decoration:none; padding:.7rem 1.1rem; border-radius:.2rem; }
+.button:hover { background:#602030; }
+.portrait { position:relative; margin:0; width:100%; aspect-ratio:1; background:var(--soft); border:1px solid var(--line); box-shadow:.65rem .65rem 0 var(--soft); }
+.portrait img { display:block; position:absolute; width:100%; height:100%; object-fit:cover; }
+.fallback { display:grid; height:100%; place-items:center; color:var(--wine); font:3rem Georgia,serif; }
+section { border-top:1px solid var(--line); padding:2.6rem 0 3rem; }
+.section-grid { display:grid; grid-template-columns:minmax(10rem,1fr) minmax(0,2.9fr); gap:1.35rem 2.5rem; }
+h2 { font-size:clamp(1.85rem,4vw,2.55rem); font-weight:400; }
+h2::after { content:""; display:block; background:var(--wine); width:2.3rem; height:2px; margin-top:.8rem; }
+h3 { font-size:clamp(1.24rem,2vw,1.52rem); }
+.about { margin:0; max-width:65ch; }
+.entry { padding:1.35rem 0; border-bottom:1px solid var(--line); }
+.entry:first-child { padding-top:0; }
+.entry:last-child { border:0; padding-bottom:0; }
+.entry-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.35rem 1rem; }
+.date { color:var(--muted); font-size:.9rem; white-space:nowrap; }
+.role { margin:.3rem 0 .45rem; font-weight:650; }
+.entry ul { margin:.35rem 0 0; padding-left:1.2rem; }
+.entry li + li { margin-top:.2rem; }
+.entry li::marker { color:var(--wine); }
+.tags { display:flex; flex-wrap:wrap; gap:.55rem; list-style:none; margin:0; padding:0; }
+.tags li { padding:.32rem .8rem; background:var(--soft); border:1px solid var(--line); border-radius:.22rem; }
+#contact { padding-bottom:4.5rem; }
+.contact-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.55rem 1.45rem; font-weight:650; }
+@media (max-width:42rem) {
+  :root { --offset:6.6rem; }
+  .wrap { width:calc(100% - 2rem); }
+  nav { align-items:flex-start; flex-direction:column; gap:0; padding:.45rem 0 .3rem; }
+  nav ul { width:100%; justify-content:space-between; gap:.3rem; font-size:.86rem; }
+  .hero { grid-template-columns:1fr; gap:1.5rem; padding:2.35rem 0 2.65rem; }
+  .portrait { width:min(58%, 14rem); }
+  .section-grid { grid-template-columns:1fr; }
+  section { padding:1.9rem 0 2.15rem; }
+}
+@media (max-width:22rem) {
+  :root { --offset:8rem; }
+  nav ul { flex-wrap:wrap; justify-content:flex-start; column-gap:.65rem; }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="#top">Brinda Roy</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+  <div class="hero">
+    <div>
+      <h1>Brinda Roy</h1>
+      <p class="title">Applied Economics &amp; Management Student at Cornell Dyson</p>
+      <p class="interest">Exploring finance and consulting internships. My experience spans Gulf market-entry research and field research with Bronx street vendors.</p>
+      <div class="actions">
+        <a class="button" href="#experience">View Experience</a>
+        <a href="mailto:bpr48@cornell.edu">Email me</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="profile.jpg" width="400" height="400" alt="Brinda Roy smiling in her headshot">
+      <span class="fallback" aria-hidden="true">BR</span>
+    </figure>
+  </div>
+
+  <section class="section-grid" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <p class="about">I’m a first-year student at Cornell Dyson, where I study applied economics and management. I’m especially interested in how businesses grow in emerging markets and how financial services can better reach people working in informal economies.</p>
+  </section>
+
+  <section class="section-grid" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience</h2>
+    <div>
+      <article class="entry">
+        <div class="entry-head"><h3>AstroLabs</h3><span class="date">Jun 2025 – Aug 2025</span></div>
+        <p class="role">Sales, Acquisitions &amp; Communications Intern</p>
+        <ul>
+          <li>Researched 200+ venture-backed companies by sector, funding stage, and geography to identify prospects for Gulf market entry.</li>
+          <li>Built market maps, prospect briefs, and CRM records for the sales and strategy teams.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Harvard Business School</h3><span class="date">May 2024 – Jun 2025</span></div>
+        <p class="role">Research Assistant to Professor Reshmaan Hussam</p>
+        <ul>
+          <li>Conducted 175+ hours of research on the economics of genocide in Rwanda and the development effects of the Rohingya crisis.</li>
+          <li>Synthesized academic literature and archival evidence across the two cases for weekly updates and research calls.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Shah &amp; Sakhuja CPA</h3><span class="date">Aug 2024 and Aug 2025</span></div>
+        <p class="role">Accounting Apprentice</p>
+        <ul>
+          <li>Categorized recurring income and expenses and organized monthly small-business records in QuickBooks.</li>
+          <li>Organized source documents and client files for bookkeeping, payroll, tax, and audit preparation.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Street Vendor Economic Research Initiative</h3><span class="date">Apr 2026 – Jun 2026</span></div>
+        <p class="role">Founder &amp; Lead Researcher</p>
+        <ul>
+          <li>Conducted 200+ in-person, multilingual surveys on revenue and permits across three Bronx neighborhoods.</li>
+          <li>Analyzed barriers to formalization and resource access and presented recommendations to Street Vendor Project leaders and Bronx District 15 stakeholders.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>DECA</h3><span class="date">Sep 2022 – Jun 2026</span></div>
+        <p class="role">Co-President, Director of Written Events &amp; New York State Region 3 Officer</p>
+        <ul>
+          <li>Co-led a 90+ member chapter and redesigned written-event preparation through research checkpoints, reviews, and rehearsals.</li>
+          <li>Coordinated a regional competition for 25+ chapters and 500+ students, handling the venue move, judge recruitment, and scheduling.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Edgemont Economics Competition Team</h3><span class="date">Sep 2024 – Jun 2026</span></div>
+        <p class="role">Founder &amp; President</p>
+        <ul>
+          <li>Founded Edgemont’s first economics team and set up weekly macroeconomics, microeconomics, and quiz-bowl practice.</li>
+          <li>Won the 2025 New York State National Economics Challenge in the team’s first season.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-grid" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div>
+      <div class="entry-head"><h3>Cornell University</h3><span class="date">Expected May 2030</span></div>
+      <p class="role">B.S. in Applied Economics and Management</p>
+      <div>Charles H. Dyson School of Applied Economics and Management</div>
+      <ul>
+        <li>Meinig Family Cornell National Scholar</li>
+        <li>Dyson Scholar</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-grid" id="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">Skills</h2>
+    <ul class="tags">
+      <li>QuickBooks</li>
+      <li>CRM recordkeeping</li>
+      <li>Market mapping</li>
+      <li>Company screening</li>
+      <li>Field surveys</li>
+      <li>Research synthesis</li>
+    </ul>
+  </section>
+
+  <section class="section-grid" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <div class="contact-links">
+      <a href="mailto:bpr48@cornell.edu">bpr48@cornell.edu</a>
+      <a href="https://www.linkedin.com/in/brinda-roy-26979a261/">LinkedIn</a>
+    </div>
+  </section>
+</main>
+<script>
+const portrait = document.querySelector('.portrait img');
+function showFallback() {
+  portrait.style.display = 'none';
+}
+portrait.addEventListener('error', showFallback);
+if (portrait.complete && portrait.naturalWidth === 0) showFallback();
+</script>
+</body>
+</html>
